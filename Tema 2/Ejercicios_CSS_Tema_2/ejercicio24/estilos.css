@@ -1,0 +1,26 @@
+.examplemultiplebackgroundsa {
+    width: 970px;
+    height: 480px;
+    
+    /* 1º la decoración floral, 2º el lazo, 3º el papel antiguo */
+    background-image: url('decoration.png'), url('lazo.png'), url('old_paper.jpg');
+    
+    /* Posición en el mismo orden: arriba-izquierda, abajo-derecha, arriba-izquierda */
+    background-position: top left, bottom 15px right 20px, top left;
+    
+    /* Tamaño en el mismo orden: flor a ~280px, lazo a ~150px, papel al 100% */
+    background-size: 280px auto, 150px auto, 100% 100%;
+    
+    /* Evitamos repetición en las tres capas */
+    background-repeat: no-repeat, no-repeat, no-repeat;
+}
+
+.examplemultiplebackgroundsa p {
+    text-align: right;
+    font-family: "Times New Roman";
+    font-weight: bold;
+    font-size: 24px;
+    padding: 10px 20px;
+    margin: 0;
+    color: #000;
+}

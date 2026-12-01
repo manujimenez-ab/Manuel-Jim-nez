@@ -1,0 +1,17 @@
+PRACTICA HTML Y CSS
+
+1. Abre la carpeta practica_html_css.
+2. Abre index.html con el navegador.
+3. Todas las páginas están conectadas mediante el menú superior.
+4. Los estilos están en css/estilos.css.
+5. Puedes cambiar los datos en blanco de index.html por tus datos personales.
+
+La práctica contiene:
+- Página personal.
+- Página de documentación HTML y CSS.
+- Horario semanal de 8:00 a 14:00.
+- Página de tributo al Real Betis Balompié.
+- Catálogo de productos tecnológicos.
+- Catálogo de vídeos de tecnología.
+
+Nota: algunas imágenes se cargan desde Internet, por lo que es necesario tener conexión.
